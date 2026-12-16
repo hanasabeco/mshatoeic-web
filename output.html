@@ -1,0 +1,26 @@
+<button
+      onclick="onClick"
+      class="flex items-center gap-3 text-left group focus:outline-none select-none"
+      title="Về trang chủ Ms Ha TOEIC"
+    >
+      <div class="relative flex-shrink-0 w-11 h-11 sm:w-12 sm:h-12 bg-white rounded-xl shadow-sm border border-orange-100 flex items-center justify-center group-hover:scale-105 transition-transform">
+        <svg viewBox="0 0 64 64" class="w-10 h-10 sm:w-11 sm:h-11">
+          {spiralDots}
+        </svg>
+      </div>
+      <div class="flex flex-col">
+        <div class="flex items-baseline tracking-tight leading-none">
+          <span class="text-xl sm:text-2xl font-medium text-[#5B2C83]">
+            Ms Ha{' '}
+          </span>
+          <span class="text-xl sm:text-2xl font-extrabold text-[#6A2C91] ml-1">
+            TOEIC
+          </span>
+        </div>
+        {!compact && (
+          <span class="text-[11px] sm:text-xs font-semibold tracking-wide bg-gradient-to-r from-[#D92B2B] via-[#E85D1A] to-[#F59E0B] bg-clip-text text-transparent mt-0.5">
+            English Language Center
+          </span>
+        )}
+      </div>
+    </button>
